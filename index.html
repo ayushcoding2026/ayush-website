@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+     <title> Ayush Portfolio</title>
+
+     <style>
+          html {
+               scroll-behavior: smooth;
+          }
+
+          body {
+               margin: 0;
+               font-family: Arial,
+sans-serif;
+               background=color: #f2f2f2;
+          }
+          
+          nav {
+          background-color: #222;
+          padding-top: 18px;
+          text-align: center;
+       }
+
+       nav a {
+           color:white;
+           text-decoration: none;
+           margin: 15px;
+           font-size: 18px;
+       }
+
+       section {
+          padding: 80px 20px;
+          text-align: center;
+          min-height: 300px;
+       }
+
+       #home {
+          background-color: lightblue;
+       }
+
+       h1 {
+           font-size: 50px;
+       }
+
+       h2 {
+           font-size: 35px;
+       }
+
+       p {
+           font-size: 20px;
+       }
+
+       .skill {
+          display: inline-block;
+          background-color: white;
+          padding: 20px;
+          margin: 10px;
+          border-radius: 10px;
+       }
+
+       button {
+          padding: 12px 25px;
+          font-size: 18px;
+          border: none;
+          border-radius: 8px;
+          cursor: pointer;
+       }
+     </style>
+</head>
+<body>
+     <nav>
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+     </nav>
+     <section id="home">
+          <h1>Welcome to Ayush's Website </h1>
+          <p>My First Proper Website</p>
+          <button onclick="showMessage()">Click Me</button>
+          <p id="message"></p>
+     </section>
+
+     <section id="about">
+          <h2>About Me</h2>
+          <p>Hello! I am Ayush. I am learning coding and web development.</p>
+     </section>
+
+     <section id="skills">
+          <h2>My Skills</h2>
+
+          <div class="skill">HTML</div>
+          <div class="skill">CSS</div>
+          <div class="skill">javaScript</div>
+     </section>
+     
+     <section id="contact">
+          <h2>Contact</h2>
+          <p>You can contact me here.</p>
+          <button onclick="showContact()">Contact Me</button>
+          <p id="contactMessage"></p>
+     </section>
+          
+     <script>
+          function showMessage() {
+          document.getElementById("message").innerHTML ="Hello Ayush! You clicked the button ";
+          }
+          function showContact() {
+          document.getElementById("contactMessage").innerHTML ="Thanks for visiting my website! ";
+          }
+     </script>
+
+</body>
+</html>
